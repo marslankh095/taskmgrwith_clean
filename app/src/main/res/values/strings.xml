@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">taskbuddy</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="scan_qr">Scan QR</string>
+    <string name="search">Search</string>
+    <string name="no_tasks_found">No tasks found</string>
+    <string name="search_tasks">Search tasks...</string>
+</resources>
